@@ -10,6 +10,7 @@ Welcome to the BudFlix wiki!
 | `type_id`    | integer      | Foreign Key to type table |
 
 * `name` data is being populated from [strains API](http://strains.evanbusse.com/)
+* index on `name, unique: true`
 
 ## `type`
 | Column name | Data type | Details |
