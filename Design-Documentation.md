@@ -35,3 +35,32 @@ Welcome to the BudFlix wiki!
 | `name`    | string      | Positive, Negative, Medicinal  |
 
 * `category` has a **one to many** relationship with the `effect` table
+
+## `strain_to_effect`
+| Column name | Data type | Details |
+|   :---      |     :---:      |  :---: |
+| `strain_id`   | integer     | Foreign Key |
+| `effect_id`    | integer   | Foreign Key  |
+
+* Join table to facilitate **M2M** relationship between `strain` and `effect`
+* **One to many** relationship with `effect`
+* **One to many** relationship with `strain`
+
+## `strain_to_flavour`
+| Column name | Data type | Details |
+|   :---      |     :---:      |  :---: |
+| `strain_id`   | integer     | Foreign Key |
+| `flavour_id`    | integer      | Foreign key  |
+
+* Join table to facilitate **M2M** relationship between `strain` and `flavour`
+* **One to many** relationship with `effect`
+* **One to many** relationship with `flavour`
+
+## `flavour`
+| Column name | Data type | Details |
+|   :---      |     :---:      |  :---: |
+| `flavour_id`   | integer     | Primary Key |
+| `name`    | string      | variety of flavours derived from API  |
+
+
+***
