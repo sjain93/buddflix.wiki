@@ -6,4 +6,4 @@ _Link to deployed page here_
 * Frontend Routes
 * MVP List
 * sample state
-* [Database Schema](https://github.com/sjain93/budflix/wiki/Design-Documentation---DB)
+* [schema](https://github.com/sjain93/budflix/wiki/Design-Documentation---DB)
