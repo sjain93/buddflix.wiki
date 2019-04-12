@@ -28,6 +28,7 @@ Welcome to the BudFlix wiki!
 | `category_id`    | integer      | Foreign Key to category table |
 
 * Many `effect` in strain entity
+* index on `name, unique: true`
 
 ## `category`
 | Column name | Data type | Details |
@@ -62,6 +63,8 @@ Welcome to the BudFlix wiki!
 |   :---      |     :---:      |  :---: |
 | `flavour_id`   | integer     | Primary Key |
 | `name`    | string      | variety of flavours derived from API  |
+
+* index on `name, unique: true`
 
 
 ***
