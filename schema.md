@@ -1,7 +1,7 @@
 Welcome to the BudFlix wiki!
 
 # Database Schema
-
+Backend Django REST server will serve `strain` related information for React front end to consume and combine with TMDB API.
 ## `strain`
 | Column name | Data type | Details |
 |   :---      |     :---:      |  :---: |
