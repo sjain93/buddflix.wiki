@@ -1,3 +1,7 @@
-Welcome to the budflix wiki!
+Welcome to the BudFlix wiki!
 
-* Link to our [database schema](https://github.com/sjain93/budflix/wiki/Design-Documentation---DB)
+* Backend Routes
+* Frontend Routes
+* MVP List
+* sample state
+* [Database Schema](https://github.com/sjain93/budflix/wiki/Design-Documentation---DB)
