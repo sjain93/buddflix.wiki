@@ -1,4 +1,4 @@
-Welcome to the BudFlix wiki!
+Welcome to the BuddFlix wiki!
 
 You will find all the documentation related to this project here.
 
