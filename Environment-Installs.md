@@ -18,5 +18,8 @@
 # React/Node
 * `npm install yarn`
 * `dotenv`
+* `spring`
+* `slide`
+
 
 
