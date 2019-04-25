@@ -5,18 +5,23 @@ Backend Django REST server will serve `strain` related information for React fro
 |   :---      |     :---:      |  :---: |
 | `strain_id`   | integer     | Primary Key |
 | `name`    | string      | Name of the strain  |
-| `type_id`    | integer      | Foreign Key to type table |
+| `race`    | string      | Foreign Key to race table |
+| `effects`    | string      | Many to many field |
+| `flavours`    | string      | Many to many field |
 
 * `name` data is being populated from [Strains API](http://strains.evanbusse.com/)
 * index on `name, unique: true`
+* `race` data is maintained by a ForeignKey relationship
+* see join tables for Many to Many relationship descriptions
 
-## `type`
+
+## `race`
 | Column name | Data type | Details |
 |   :---      |     :---:      |  :---: |
-| `type_id`   | integer     | Primary Key |
+| `race_id`   | integer     | Primary Key |
 | `name`    | string      | Sativa, Indica, Hybrid  |
 
-* `type` has a **one to many** relationship with the `strain` table
+* `race` has a **one to many** relationship with the `strain` table
 
 ## `effect`
 | Column name | Data type | Details |
@@ -64,5 +69,14 @@ Backend Django REST server will serve `strain` related information for React fro
 
 * index on `name, unique: true`
 
+## `genre`
+| Column name | Data type | Details |
+|   :---      |     :---:      |  :---: |
+| `genre_id`   | integer     | Primary Key |
+| `name`    | string      | TMDB derived genres  |
+| `tmdb_id`    | string      | TMDB db id numbers for API call  |
+| `race`    | string      | Foreign Key to race table |
+
+* `race` data is maintained by a ForeignKey relationship
 
 ***
