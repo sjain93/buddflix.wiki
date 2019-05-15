@@ -17,7 +17,7 @@
 
 ### You will find all the documentation related to this project here.
 
-[Buddflix](www.buddflix.com)
+(www.buddflix.com)
 
 API deployed at
 [Buddflix API (ex. route Strain)](https://buddflix.herokuapp.com/api/strain/)
